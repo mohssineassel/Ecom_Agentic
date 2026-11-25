@@ -43,7 +43,6 @@ def get_seller_performance(limit:int, order_by:str, ascending: bool = False):
                 LIMIT :limit
             """),{"limit" : limit}
         )
-
         return [dict(row) for row in result.mappings().all()]
 
 
@@ -56,7 +55,6 @@ def get_customer_activity():
                 ORDER BY total_sales DESC
             """)
         )
-
         return [dict(row) for row in result.mappings().all()]
 
   
@@ -85,7 +83,6 @@ def get_delivery_performance():
                 GROUP BY delivery_status;
             """)
         )
-
         return [dict(row) for row in result.mappings().all()]
 
 
