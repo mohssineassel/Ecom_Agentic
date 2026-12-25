@@ -10,7 +10,7 @@ def seller_performance(limit: int = 10, order_by: str = "product_sales",ascendin
     return get_seller_performance(limit=limit, order_by=order_by,ascending=ascending)
 
 @tool
-def monthly_sales(limit: int = 10, order_by: str = "sales_month",ascending: bool = True) -> list[dict]:
+def monthly_sales(limit: int = 50, order_by: str = "sales_month",ascending: bool = True) -> list[dict]:
     """
     Return the sales of every month ranked by a metric.
     order_by: one of product_sales, total_orders, sales_month, freight_sales and total_sales.
